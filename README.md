@@ -18,6 +18,22 @@
 
 ###
 
+<p align="center">
+  <a href="https://welut-cor.github.io/ascii-eye/"><img src="https://raw.githubusercontent.com/Welut-cor/ascii-eye/main/media/demo.gif" width="560" alt="ASCII-глаз"/></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Welut-cor/ascii-eye">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/pin?username=Welut-cor&repo=ascii-eye&hide_border=true&locale=ru&bg_color=0d1117&title_color=c084fc&icon_color=22d3ee&text_color=c9d1d9" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/pin?username=Welut-cor&repo=ascii-eye&hide_border=true&locale=ru&bg_color=ffffff&title_color=7c3aed&icon_color=0891b2&text_color=1f2328" />
+      <img alt="ascii-eye" src="https://github-readme-stats-fast.vercel.app/api/pin?username=Welut-cor&repo=ascii-eye&hide_border=true&locale=ru&bg_color=ffffff&title_color=7c3aed&icon_color=0891b2&text_color=1f2328" />
+    </picture>
+  </a>
+</p>
+
+###
+
 <div align="center">
   <img src="https://skillicons.dev/icons?i=html" height="40" alt="HTML5" title="HTML5"/>
   <img width="12" />
