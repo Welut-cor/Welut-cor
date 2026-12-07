@@ -23,9 +23,9 @@
 </p>
 
 <div align="center">
-  <a href="https://welut-cor.github.io/ascii-eye/"><img src="https://img.shields.io/badge/ASCII_eye-%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8C-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white" alt="ASCII eye - открыть"/></a>
+  <a href="https://welut-cor.github.io/ascii-eye/"><img src="knopki/ascii-eye-sajt.svg" alt="ASCII eye - открыть"/></a>
   <img width="12" />
-  <a href="https://github.com/Welut-cor/ascii-eye"><img src="https://img.shields.io/badge/GitHub-ascii--eye-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub ascii-eye"/></a>
+  <a href="https://github.com/Welut-cor/ascii-eye"><img src="knopki/ascii-eye-github.svg" alt="GitHub ascii-eye"/></a>
 </div>
 
 ###
